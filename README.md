@@ -1,6 +1,6 @@
 # Brightside Web Studio
 
-A lightweight, responsive static website for Brightside Web Studio.
+A conversion-focused, responsive static website for Brightside Web Studio, with service positioning, transparent starting prices, portfolio concepts and enquiry paths.
 
 ## Project structure
 
